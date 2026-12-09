@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="1200" height="175" role="img" aria-label="FMOWEB Key Agency Telemetry Metrics">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1222"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="sweepBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="sweepOrange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="sweepGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="sweepCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: 1,200+ Projects -->
+  <g transform="translate(0, 8)">
+    <rect width="282" height="156" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#sweepBlue)"/>
+    <circle cx="252" cy="30" r="5" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="42" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#64748b">GLOBAL TRACK RECORD</text>
+    <text x="24" y="88" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="38" font-weight="900" fill="#ffffff">1,200+</text>
+    <text x="24" y="114" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#94a3b8">Projects Delivered Across 12+ Countries</text>
+    <rect x="24" y="132" width="234" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="24" y="132" width="0" height="5" rx="2.5" fill="url(#sweepBlue)">
+      <animate attributeName="width" values="0;212;212" keyTimes="0;0.5;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Card 2: 100+ Live Demos -->
+  <g transform="translate(306, 8)">
+    <rect width="282" height="156" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#sweepOrange)"/>
+    <circle cx="252" cy="30" r="5" fill="#fb923c">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="42" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#64748b">READY STOREFRONTS</text>
+    <text x="24" y="88" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="38" font-weight="900" fill="#fb923c">100+</text>
+    <text x="24" y="114" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#94a3b8">Live Demos · bKash &amp; Nagad Ready</text>
+    <rect x="24" y="132" width="234" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="24" y="132" width="0" height="5" rx="2.5" fill="url(#sweepOrange)">
+      <animate attributeName="width" values="0;224;224" keyTimes="0;0.5;1" dur="4s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Card 3: Fraud Shield -->
+  <g transform="translate(612, 8)">
+    <rect width="282" height="156" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#sweepGreen)"/>
+    <circle cx="252" cy="30" r="5" fill="#4ade80">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="42" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#64748b">RTO LOSS PREVENTION</text>
+    <text x="24" y="88" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="36" font-weight="900" fill="#4ade80">3 Couriers</text>
+    <text x="24" y="114" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#94a3b8">Steadfast · Pathao · RedX Check</text>
+    <rect x="24" y="132" width="234" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="24" y="132" width="0" height="5" rx="2.5" fill="url(#sweepGreen)">
+      <animate attributeName="width" values="0;234;234" keyTimes="0;0.5;1" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Card 4: Open-Source Suite -->
+  <g transform="translate(918, 8)">
+    <rect width="282" height="156" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#sweepCyan)"/>
+    <circle cx="252" cy="30" r="5" fill="#22d3ee">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="42" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#64748b">OPEN-SOURCE TOOLS</text>
+    <text x="24" y="88" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="36" font-weight="900" fill="#38bdf8">5 Public</text>
+    <text x="24" y="114" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#94a3b8">MIT Tools · Live Pages &amp; CI Passing</text>
+    <rect x="24" y="132" width="234" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="24" y="132" width="0" height="5" rx="2.5" fill="url(#sweepCyan)">
+      <animate attributeName="width" values="0;205;205" keyTimes="0;0.5;1" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

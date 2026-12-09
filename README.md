@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://fmoweb.com" target="_blank">
-    <img src="./assets/fmoweb-banner.svg" alt="FMOWEB — Web Design, E-Commerce & Automation Agency in Bangladesh" width="100%" />
+    <img src="./assets/fmoweb-banner.svg" alt="FMOWEB Animated Hero — Web Design, E-Commerce & Automation Agency in Bangladesh" width="100%" />
   </a>
 
   <br/><br/>
@@ -8,9 +8,15 @@
   <a href="https://fmoweb.com"><img src="https://img.shields.io/badge/Official%20Website-fmoweb.com-f97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FMOWEB Official Website" /></a>
   <a href="https://fmoweb.com/demo"><img src="https://img.shields.io/badge/Live%20Demos-100%2B%20Stores-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="100+ Live E-Commerce Demos" /></a>
   <a href="https://fmoweb.com/fraud-checker"><img src="https://img.shields.io/badge/Free%20Tool-Courier%20Fraud%20Checker-16a34a?style=for-the-badge&logo=shield&logoColor=white" alt="BD Courier Fraud Checker" /></a>
-  <a href="https://fmoweb.com/tools"><img src="https://img.shields.io/badge/Free%20Tools-Image%20%26%20Web%20Suite-7c3aed?style=for-the-badge&logo=toolbox&logoColor=white" alt="FMOWEB Free Online Tools" /></a>
+  <a href="https://fmoweb.com/tools"><img src="https://img.shields.io/badge/Free%20Tools-Image%20%26%20Web%20Suite-0ea5e9?style=for-the-badge&logo=toolbox&logoColor=white" alt="FMOWEB Free Online Tools" /></a>
   <a href="https://www.facebook.com/fmoweb0"><img src="https://img.shields.io/badge/Facebook-fmoweb0-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="FMOWEB Facebook" /></a>
   <a href="https://www.youtube.com/@fmoweb"><img src="https://img.shields.io/badge/YouTube-%40fmoweb-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="FMOWEB YouTube" /></a>
+
+  <br/><br/>
+
+  <a href="https://fmoweb.com/website-packages" target="_blank">
+    <img src="./assets/fmoweb-metrics.svg" alt="FMOWEB Telemetry — 1,200+ Projects, 100+ Live Demos, 3-Courier Fraud Shield, 5 MIT Open-Source Tools" width="100%" />
+  </a>
 </div>
 
 ---
@@ -54,17 +60,13 @@ We maintain practical, zero-bloat open-source tools built specifically for **Ban
 
 ---
 
-## Bangladesh E-Commerce Fraud & Delivery Workflow
+## Automated E-Commerce & Fraud Shield Architecture
 
-```mermaid
-flowchart LR
-    A[Customer Places COD / bKash Order] --> B[Validate BD Phone 013-019]
-    B --> C[Check Courier History via fmoweb.com/fraud-checker]
-    C -->|High Success Rate| D[Generate Printable Invoice]
-    C -->|High Return Risk| E[Request Advance Delivery Charge via bKash/Nagad]
-    E --> D
-    D --> F[Book Parcel on Steadfast / Pathao / RedX]
-```
+<div align="center">
+  <a href="https://fmoweb.com/fraud-checker" target="_blank">
+    <img src="./assets/fmoweb-ecosystem.svg" alt="FMOWEB Animated E-Commerce & Courier Fraud Shield Architecture" width="100%" />
+  </a>
+</div>
 
 ---
 
@@ -81,7 +83,7 @@ flowchart LR
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
 </p>
 
-**Integrations & Ecosystem:** bKash · Nagad · SSLCommerz · aamarpay · ShurjoPay · Steadfast Courier · Pathao Courier · RedX · Facebook CAPI & Pixel · Google Analytics
+**Integrations & Ecosystem:** bKash · Nagad · SSLCommerz · PortWallet · ShurjoPay · Steadfast Courier · Pathao Courier · RedX · Facebook CAPI & Pixel · Google Analytics
 
 ---
 
@@ -114,6 +116,11 @@ flowchart LR
 - **YouTube Channel:** [https://www.youtube.com/@fmoweb](https://www.youtube.com/@fmoweb)
 - **Blog & Guides:** [https://fmoweb.com/blog](https://fmoweb.com/blog)
 
+<br/>
+
 <div align="center">
-  <sub>Built with ❤️ in Bangladesh by <a href="https://fmoweb.com">FMOWEB</a> — If our free open-source tools help your business or project, consider giving a ⭐!</sub>
+  <a href="https://fmoweb.com" target="_blank">
+    <img src="./assets/fmoweb-footer.svg" alt="Build Fast. Scale Fearlessly. — Powered by FMOWEB" width="100%" />
+  </a>
+  <sub>Built in Bangladesh by <a href="https://fmoweb.com">FMOWEB</a> — Star ⭐ our open-source seller tools if they help your business!</sub>
 </div>

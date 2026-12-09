@@ -1,74 +1,265 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="FMOWEB — Web Design, E-Commerce &amp; Automation Agency in Bangladesh">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="FMOWEB Animated Hero Banner — Web Design, E-Commerce &amp; Automation Agency">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#030712"/>
-      <stop offset="55%" stop-color="#0a1224"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+    <style>
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -120; }
+      }
+      @keyframes pillPulse {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      .float-1 { animation: floatSlow 5.2s ease-in-out infinite; }
+      .float-2 { animation: floatSlow 6.0s ease-in-out 0.6s infinite; }
+      .float-3 { animation: floatSlow 5.6s ease-in-out 1.2s infinite; }
+      .float-4 { animation: floatSlow 6.4s ease-in-out 1.8s infinite; }
+      .cursor { animation: cursorBlink 1s steps(1) infinite; }
+      .circuit-flow { stroke-dasharray: 14 10; animation: dashFlow 3.2s linear infinite; }
+      .circuit-flow-rev { stroke-dasharray: 10 14; animation: dashFlow 4.2s linear infinite reverse; }
+    </style>
+
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#071127"/>
+      <stop offset="100%" stop-color="#0c152e"/>
     </linearGradient>
-    <radialGradient id="blueGlow" cx="18%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="orangeGlow" cx="84%" cy="78%" r="46%">
-      <stop offset="0%" stop-color="#f97316" stop-opacity="0.25"/>
+
+    <radialGradient id="orbOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#ea580c" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="brandOrange" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f97316"/>
-      <stop offset="100%" stop-color="#fb923c"/>
+      <stop offset="50%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#fdba74"/>
     </linearGradient>
-    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2563eb"/>
-      <stop offset="100%" stop-color="#f97316"/>
+
+    <linearGradient id="emblemGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.45"/>
+
+    <linearGradient id="emblemGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="54%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="techGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.9" opacity="0.5"/>
+      <circle cx="0" cy="0" r="1.1" fill="#334155" opacity="0.6"/>
     </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="400" rx="22"/>
+    </clipPath>
+
+    <clipPath id="typingClip">
+      <rect x="132" y="208" width="0" height="44">
+        <animate attributeName="width" values="0;610;610;0" keyTimes="0;0.36;0.9;1" dur="8.5s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <path id="streamPathA" d="M 790 60 C 900 60, 920 155, 1030 155 C 1105 155, 1140 120, 1180 120"/>
+    <path id="streamPathB" d="M 820 340 C 925 340, 945 225, 1055 225 C 1120 225, 1145 265, 1185 265"/>
   </defs>
 
-  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#blueGlow)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#orangeGlow)"/>
-  <rect x="1.5" y="1.5" width="1197" height="317" rx="17" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <g clip-path="url(#cardClip)">
+    <!-- Base canvas -->
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#techGrid)"/>
 
-  <!-- Left geometric monogram card -->
-  <rect x="64" y="66" width="84" height="84" rx="20" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
-  <path d="M88 92 H126 V103 H100 V113 H121 V124 H100 V138 H88 Z" fill="url(#iconGrad)"/>
-  <circle cx="130" cy="130" r="6" fill="#f97316"/>
+    <!-- Breathing Aurora Orbs -->
+    <circle cx="210" cy="110" r="280" fill="url(#orbBlue)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 35 18; 0 0" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1010" cy="300" r="300" fill="url(#orbOrange)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -40 -22; 0 0" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="40" r="210" fill="url(#orbCyan)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="6s" repeatCount="indefinite"/>
+    </circle>
 
-  <!-- Brand title -->
-  <text x="168" y="114" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="-1.5" fill="#ffffff">
-    FMO<tspan fill="url(#brandGrad)">WEB</tspan>
-  </text>
-  <text x="170" y="146" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18" font-weight="600" fill="#94a3b8">
-    Web Design, E-Commerce &amp; Automation Agency — Bangladesh
-  </text>
+    <!-- Animated Right Circuit Streams -->
+    <g fill="none" stroke-linecap="round">
+      <use href="#streamPathA" stroke="#1e3a8a" stroke-width="2" opacity="0.55"/>
+      <use href="#streamPathA" stroke="#38bdf8" stroke-width="2" class="circuit-flow" opacity="0.8"/>
+      <use href="#streamPathB" stroke="#7c2d12" stroke-width="2" opacity="0.5"/>
+      <use href="#streamPathB" stroke="#f97316" stroke-width="2" class="circuit-flow-rev" opacity="0.85"/>
+    </g>
 
-  <!-- Right live domain badge -->
-  <rect x="926" y="72" width="210" height="46" rx="23" fill="#0f172a" stroke="#f97316" stroke-width="1.5"/>
-  <circle cx="954" cy="95" r="5.5" fill="#22c55e"/>
-  <text x="970" y="101" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">
-    fmoweb.com
-  </text>
+    <!-- Moving Energy Packets on Circuit Paths -->
+    <circle r="4.5" fill="#38bdf8">
+      <animateMotion dur="3.6s" repeatCount="indefinite">
+        <mpath href="#streamPathA"/>
+      </animateMotion>
+    </circle>
+    <circle r="9" fill="#38bdf8" opacity="0.28">
+      <animateMotion dur="3.6s" repeatCount="indefinite">
+        <mpath href="#streamPathA"/>
+      </animateMotion>
+    </circle>
 
-  <!-- Feature pills row -->
-  <g font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">
-    <rect x="64" y="198" width="190" height="38" rx="10" fill="#0f172a" stroke="#334155"/>
-    <text x="86" y="222">100+ Live Store Demos</text>
+    <circle r="4.5" fill="#fb923c">
+      <animateMotion dur="4.4s" repeatCount="indefinite">
+        <mpath href="#streamPathB"/>
+      </animateMotion>
+    </circle>
+    <circle r="9" fill="#f97316" opacity="0.28">
+      <animateMotion dur="4.4s" repeatCount="indefinite">
+        <mpath href="#streamPathB"/>
+      </animateMotion>
+    </circle>
 
-    <rect x="270" y="198" width="215" height="38" rx="10" fill="#0f172a" stroke="#334155"/>
-    <text x="290" y="222">bKash &amp; Nagad Ready</text>
+    <!-- Floating Ambient Tech Particles -->
+    <g fill="#38bdf8" opacity="0.5">
+      <circle cx="780" cy="110" r="2.2">
+        <animate attributeName="cy" values="110;92;110" dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="960" cy="88" r="2.8" fill="#fb923c">
+        <animate attributeName="cy" values="88;108;88" dur="5.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="885" cy="275" r="2.4">
+        <animate attributeName="cy" values="275;255;275" dur="4.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1115" cy="195" r="3" fill="#22c55e">
+        <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3s" repeatCount="indefinite"/>
+      </circle>
+    </g>
 
-    <rect x="501" y="198" width="248" height="38" rx="10" fill="#0f172a" stroke="#334155"/>
-    <text x="521" y="222">Courier Fraud Checker (BD)</text>
+    <!-- Orbital Brand Emblem Core -->
+    <g transform="translate(114, 114)">
+      <!-- Pulsing Aura -->
+      <circle r="54" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.35">
+        <animate attributeName="r" values="46;62;46" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0.08;0.6" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Outer Rotating Dashed Orbital Ring -->
+      <circle r="50" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="10 8" opacity="0.65">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Inner Counter-Rotating Orbital Ring -->
+      <circle r="41" fill="none" stroke="#f97316" stroke-width="1.4" stroke-dasharray="5 9" opacity="0.7">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Glass Core Badge -->
+      <rect x="-32" y="-32" width="64" height="64" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+      <!-- Signature Dual-Ribbon Bolt Mark -->
+      <path d="M -14 -4 L 4 -19 C 9 -23 15 -19 11 -13 L -1 -2 L 12 -2 C 17 -2 19 4 14 8 L -5 21 C -10 24 -15 19 -11 13 L 0 3 L -12 3 C -17 3 -19 -1 -14 -4 Z" fill="url(#emblemGrad1)"/>
+      <path d="M -1 4 L 14 -2 C 17 -2 19 4 14 8 L -5 21 C -10 24 -15 19 -11 13 Z" fill="url(#emblemGrad2)" opacity="0.92"/>
+    </g>
 
-    <rect x="765" y="198" width="240" height="38" rx="10" fill="#0f172a" stroke="#334155"/>
-    <text x="785" y="222">Open-Source Seller Tools</text>
+    <!-- Main Brand Typography -->
+    <text x="192" y="108" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-2" fill="#ffffff">
+      FMO<tspan fill="url(#brandOrange)">WEB</tspan>
+    </text>
+    <text x="194" y="142" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#cbd5e1">
+      Web Design, E-Commerce &amp; Automation Agency — Bangladesh
+    </text>
+    <text x="194" y="168" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#64748b">
+      DHAKA &amp; RANGPUR · 1,200+ PROJECTS · 12+ COUNTRIES SERVED
+    </text>
+
+    <!-- Live Status Pill (Top Right) -->
+    <g transform="translate(888, 62)">
+      <rect width="248" height="44" rx="22" fill="#0f172a" fill-opacity="0.92" stroke="#334155" stroke-width="1.5"/>
+      <circle cx="28" cy="22" r="10" fill="#22c55e" opacity="0.25">
+        <animate attributeName="r" values="6;13;6" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="28" cy="22" r="5" fill="#22c55e"/>
+      <text x="48" y="27" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">
+        fmoweb.com · LIVE
+      </text>
+    </g>
+
+    <!-- Animated Typing Terminal Bar -->
+    <g>
+      <rect x="64" y="206" width="760" height="44" rx="11" fill="#060d1f" fill-opacity="0.9" stroke="#1e293b" stroke-width="1.4"/>
+      <circle cx="84" cy="228" r="4" fill="#ef4444"/>
+      <circle cx="99" cy="228" r="4" fill="#f59e0b"/>
+      <circle cx="114" cy="228" r="4" fill="#22c55e"/>
+      <g clip-path="url(#typingClip)">
+        <text x="134" y="233" font-family="'Consolas', 'Cascadia Code', monospace" font-size="15.5" font-weight="600" fill="#38bdf8">
+          &gt; Launch bKash/Nagad Shops · Stop COD Fraud · Free Seller Tools
+        </text>
+      </g>
+      <rect x="748" y="219" width="8" height="17" rx="1.5" fill="#f97316" class="cursor">
+        <animate attributeName="x" values="136;748;748;136" keyTimes="0;0.36;0.9;1" dur="8.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Floating Kinetic Feature Pills -->
+    <g font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">
+      <g class="float-1">
+        <rect x="64" y="278" width="210" height="42" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#2563eb" stroke-opacity="0.65" stroke-width="1.3"/>
+        <circle cx="84" cy="299" r="4" fill="#38bdf8"/>
+        <text x="98" y="304">100+ Live Store Demos</text>
+      </g>
+
+      <g class="float-2">
+        <rect x="290" y="278" width="225" height="42" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#f97316" stroke-opacity="0.65" stroke-width="1.3"/>
+        <circle cx="310" cy="299" r="4" fill="#fb923c"/>
+        <text x="324" y="304">bKash &amp; Nagad Auto-Pay</text>
+      </g>
+
+      <g class="float-3">
+        <rect x="531" y="278" width="246" height="42" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#22c55e" stroke-opacity="0.65" stroke-width="1.3"/>
+        <circle cx="551" cy="299" r="4" fill="#4ade80"/>
+        <text x="565" y="304">Steadfast / Pathao / RedX</text>
+      </g>
+
+      <g class="float-4">
+        <rect x="793" y="278" width="242" height="42" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.3"/>
+        <circle cx="813" cy="299" r="4" fill="#38bdf8"/>
+        <text x="827" y="304">MIT Open-Source Toolkit</text>
+      </g>
+    </g>
+
+    <!-- Bottom Caption Strip -->
+    <text x="64" y="362" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">
+      Empowering online brands, F-commerce entrepreneurs &amp; Laravel/JS developers in Bangladesh and worldwide
+    </text>
+
+    <!-- Diagonal Glass Shimmer Beam -->
+    <rect x="-500" y="-120" width="420" height="640" fill="url(#shimmer)">
+      <animateTransform attributeName="transform" type="translate" values="-200 0; 1850 0" dur="6s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
-  <!-- Footer accent bar -->
-  <text x="64" y="276" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#64748b">
-    Empowering online merchants, startups &amp; developers across Dhaka, Rangpur, and worldwide
-  </text>
+  <!-- Outer Glowing Frame -->
+  <rect x="1.5" y="1.5" width="1197" height="397" rx="21" fill="none" stroke="url(#borderGlow)" stroke-width="1.8"/>
 </svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Animated Bangladesh E-Commerce Fraud &amp; Delivery Pipeline">
+  <defs>
+    <style>
+      @keyframes flowDash {
+        to { stroke-dashoffset: -48; }
+      }
+      .wire { stroke-dasharray: 8 8; animation: flowDash 1.4s linear infinite; }
+    </style>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#0b1222"/>
+    </linearGradient>
+    <path id="wirePath" d="M 245 110 L 955 110"/>
+  </defs>
+
+  <rect width="1200" height="220" rx="18" fill="url(#pipeBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="32" y="34" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#64748b">
+    AUTOMATED E-COMMERCE &amp; COD FRAUD SHIELD PIPELINE
+  </text>
+
+  <!-- Animated Connecting Flow Wire -->
+  <line x1="250" y1="116" x2="950" y2="116" stroke="#1e293b" stroke-width="3"/>
+  <line x1="250" y1="116" x2="950" y2="116" stroke="#38bdf8" stroke-width="2.5" class="wire" opacity="0.85"/>
+
+  <!-- Moving Data Packet Dot -->
+  <circle cy="116" r="5" fill="#f97316">
+    <animate attributeName="cx" values="250;950" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="116" r="10" fill="#f97316" opacity="0.28">
+    <animate attributeName="cx" values="250;950" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Step 1 -->
+  <g transform="translate(32, 62)">
+    <rect width="248" height="114" rx="14" fill="#0f172a" stroke="#2563eb" stroke-width="1.6"/>
+    <rect x="16" y="16" width="38" height="22" rx="6" fill="#1e3a8a"/>
+    <text x="27" y="31" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#93c5fd">01</text>
+    <text x="16" y="62" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">Order &amp; Phone Check</text>
+    <text x="16" y="84" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Validate 013–019 + Dhaka/BD</text>
+    <text x="16" y="100" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#38bdf8">bd-ecommerce-kit</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(328, 62)">
+    <rect width="248" height="114" rx="14" fill="#0f172a" stroke="#22c55e" stroke-width="1.6"/>
+    <rect x="16" y="16" width="38" height="22" rx="6" fill="#14532d"/>
+    <text x="27" y="31" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#86efac">02</text>
+    <text x="16" y="62" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">Courier Fraud Shield</text>
+    <text x="16" y="84" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Inspect delivery vs return ratio</text>
+    <text x="16" y="100" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4ade80">fmoweb.com/fraud-checker</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(624, 62)">
+    <rect width="248" height="114" rx="14" fill="#0f172a" stroke="#f97316" stroke-width="1.6"/>
+    <rect x="16" y="16" width="38" height="22" rx="6" fill="#7c2d12"/>
+    <text x="27" y="31" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#fdba74">03</text>
+    <text x="16" y="62" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">Invoice &amp; Payment</text>
+    <text x="16" y="84" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#94a3b8">COD / bKash / Nagad + PDF</text>
+    <text x="16" y="100" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#fb923c">invoice-template</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(920, 62)">
+    <rect width="248" height="114" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6"/>
+    <rect x="16" y="16" width="38" height="22" rx="6" fill="#0c4a6e"/>
+    <text x="27" y="31" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#7dd3fc">04</text>
+    <text x="16" y="62" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">1-Click Courier Dispatch</text>
+    <text x="16" y="84" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Steadfast · Pathao · RedX API</text>
+    <text x="16" y="100" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#38bdf8">fmoweb.com/demo</text>
+  </g>
+</svg>
