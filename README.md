@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://fmoweb.com" target="_blank">
-    <img src="./assets/fmoweb-banner.svg" alt="FMOWEB Animated Hero — Web Design, E-Commerce & Automation Agency in Bangladesh" width="100%" />
+    <img src="./assets/fmoweb-hero.svg" alt="FMOWEB Animated Hero — Web Design, E-Commerce & Automation Agency in Bangladesh" width="100%" />
   </a>
 
   <br/><br/>
@@ -122,5 +122,6 @@ We maintain practical, zero-bloat open-source tools built specifically for **Ban
   <a href="https://fmoweb.com" target="_blank">
     <img src="./assets/fmoweb-footer.svg" alt="Build Fast. Scale Fearlessly. — Powered by FMOWEB" width="100%" />
   </a>
+  <br/><br/>
   <sub>Built in Bangladesh by <a href="https://fmoweb.com">FMOWEB</a> — Star ⭐ our open-source seller tools if they help your business!</sub>
 </div>
