@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="FMOWEB — Web Design, E-Commerce &amp; Automation Agency in Bangladesh">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="55%" stop-color="#0a1224"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orangeGlow" cx="84%" cy="78%" r="46%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#blueGlow)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#orangeGlow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="17" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left geometric monogram card -->
+  <rect x="64" y="66" width="84" height="84" rx="20" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <path d="M88 92 H126 V103 H100 V113 H121 V124 H100 V138 H88 Z" fill="url(#iconGrad)"/>
+  <circle cx="130" cy="130" r="6" fill="#f97316"/>
+
+  <!-- Brand title -->
+  <text x="168" y="114" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="-1.5" fill="#ffffff">
+    FMO<tspan fill="url(#brandGrad)">WEB</tspan>
+  </text>
+  <text x="170" y="146" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18" font-weight="600" fill="#94a3b8">
+    Web Design, E-Commerce &amp; Automation Agency — Bangladesh
+  </text>
+
+  <!-- Right live domain badge -->
+  <rect x="926" y="72" width="210" height="46" rx="23" fill="#0f172a" stroke="#f97316" stroke-width="1.5"/>
+  <circle cx="954" cy="95" r="5.5" fill="#22c55e"/>
+  <text x="970" y="101" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">
+    fmoweb.com
+  </text>
+
+  <!-- Feature pills row -->
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">
+    <rect x="64" y="198" width="190" height="38" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="86" y="222">100+ Live Store Demos</text>
+
+    <rect x="270" y="198" width="215" height="38" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="290" y="222">bKash &amp; Nagad Ready</text>
+
+    <rect x="501" y="198" width="248" height="38" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="521" y="222">Courier Fraud Checker (BD)</text>
+
+    <rect x="765" y="198" width="240" height="38" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="785" y="222">Open-Source Seller Tools</text>
+  </g>
+
+  <!-- Footer accent bar -->
+  <text x="64" y="276" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#64748b">
+    Empowering online merchants, startups &amp; developers across Dhaka, Rangpur, and worldwide
+  </text>
+</svg>
