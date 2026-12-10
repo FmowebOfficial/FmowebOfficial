@@ -57,6 +57,7 @@ We maintain practical, zero-bloat open-source tools built specifically for **Ban
 | **[bd-cod-checkout-template](https://github.com/FmowebOfficial/bd-cod-checkout-template)** | High-converting mobile-first One-Page COD + bKash/Nagad checkout UI with Dhaka/Outside shipping logic | HTML, CSS, JS | [Live Demo](https://fmowebofficial.github.io/bd-cod-checkout-template/) · MIT |
 | **[bd-teletalk-photo-maker](https://github.com/FmowebOfficial/bd-teletalk-photo-maker)** | Offline HTML5 Canvas 300×300 photo & 300×80 signature resizer for BD Govt/Teletalk jobs | HTML5 Canvas, JS | [Live Demo](https://fmowebofficial.github.io/bd-teletalk-photo-maker/) · MIT |
 | **[courier-charge-calculator](https://github.com/FmowebOfficial/courier-charge-calculator)** | Compare Pathao, Steadfast & RedX delivery + COD charges for Bangladeshi online sellers | HTML, CSS, JS | [Live Demo](https://fmowebofficial.github.io/courier-charge-calculator/) |
+| **[bd-dokan-khata](https://github.com/FmowebOfficial/bd-dokan-khata)** | Single-file offline POS, stock, customer ledger (khata) & printable invoice for Bangladeshi small shops | HTML, CSS, JS | [Live Demo](https://fmowebofficial.github.io/bd-dokan-khata/) |
 | **[awesome-bangladesh-ecommerce](https://github.com/FmowebOfficial/awesome-bangladesh-ecommerce)** | Curated directory of Bangladesh payment gateways, courier APIs, fraud checkers, tools & e-commerce resources | Markdown | Community Curated · CC0 |
 
 ---
@@ -102,7 +103,7 @@ We maintain practical, zero-bloat open-source tools built specifically for **Ban
 
 <details>
 <summary><strong>Can I use FMOWEB's GitHub repositories commercially?</strong></summary>
-<p>Yes. All public utility repositories under <code>FmowebOfficial</code> (such as <code>invoice-template</code>, <code>bd-ecommerce-kit</code>, <code>bd-cod-checkout-template</code>, <code>bd-teletalk-photo-maker</code>, and <code>courier-charge-calculator</code>) are open-sourced under permissive MIT / CC0 licenses so developers and shop owners can customize and deploy them freely.</p>
+<p>Yes. All public utility repositories under <code>FmowebOfficial</code> (such as <code>invoice-template</code>, <code>bd-ecommerce-kit</code>, <code>bd-cod-checkout-template</code>, <code>bd-teletalk-photo-maker</code>, <code>courier-charge-calculator</code>, and <code>bd-dokan-khata</code>) are open-sourced under permissive MIT / CC0 licenses so developers and shop owners can customize and deploy them freely.</p>
 </details>
 
 ---
